@@ -21,6 +21,10 @@ labs_per_chapter: 3
 lab_section: 本章实验
 lab_word: 实验
 frontier_title: 前沿视窗
+slides:                               # 课件的课程特色（系列统一版式见 tools/make_slides.py）
+  family: 模型                        # 课程群：基础 / 系统 / 数据 / 模型 / 应用，决定主题色
+  case: 花店拍照识花 · 小林学用框架     # 封面“贯穿案例”
+  character: xiaolin                  # 故事页默认人物插画 slides/images/xiaolin.png
 certificates: []
 
 chapters:
