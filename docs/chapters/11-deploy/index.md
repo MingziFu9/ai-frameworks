@@ -228,7 +228,7 @@ p = sess.run(None, {name: x})[0]                         # 预测
 !!! cert "证书考点"
     人工智能应用工程师（高级）证书的模型部署部分，会考查模型格式转换（如 ONNX）、模型量化等模型压缩方法，以及把模型封装成 Web 应用或接口服务的方法。
 
-??? microvideo "思维工具微课｜快一点，还是准一点？　4 分 40 秒"
+??? microvideo "思维工具微课｜快一点，还是准一点？　2 分 09 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/f5.jpg">
       <source src="../../assets/video/f5.mp4" type="video/mp4">

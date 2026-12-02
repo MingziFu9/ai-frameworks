@@ -297,7 +297,7 @@ Dropout 一般放在全连接层前面，比例常用 0.2～0.5。和增强积�
 !!! cert "证书考点"
     人工智能数据处理工程师（高级）证书的“深度学习实战”要求掌握框架的搭建、优化、部署。判断过拟合与欠拟合、选用早停、Dropout、数据增强等方法，属于其中“优化”的内容。
 
-??? microvideo "思维工具微课｜最好的那一次结果，怎么就找不回来了？　4 分 07 秒"
+??? microvideo "思维工具微课｜最好的那一次结果，怎么就找不回来了？　2 分 34 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/f3.jpg">
       <source src="../../assets/video/f3.mp4" type="video/mp4">

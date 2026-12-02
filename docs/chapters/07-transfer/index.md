@@ -315,7 +315,7 @@ description: 借用在 ImageNet 上预训练好的 MobileNetV2，冻结、换输
 
 低代码工具省事，但代价是“看不见里面”。学完本书，你知道这些按钮背后发生了什么，遇到效果不好时才知道从哪里下手：是数据不够、类别太像，还是过拟合了。
 
-??? microvideo "思维工具微课｜借来的模型，换台电脑还灵吗？　4 分 47 秒"
+??? microvideo "思维工具微课｜借来的模型，换台电脑还灵吗？　2 分 16 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/f4.jpg">
       <source src="../../assets/video/f4.mp4" type="video/mp4">

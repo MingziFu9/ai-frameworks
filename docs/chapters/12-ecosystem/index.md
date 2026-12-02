@@ -91,7 +91,7 @@ model.train(100, train_ds)                           # 训练 100 轮
 
 名字不同，步骤完全一样。编者在 CPU 上实际运行，训练 100 轮后验证集 30 朵花全部认对（准确率 1.0），对新花 `[5.1, 3.5, 1.4, 0.2]` 的预测是“山鸢尾”，把握 99.9%。昇思在昇腾芯片上能发挥最大的性能，华为云 ModelArts 和昇思大模型平台都提供了带昇腾芯片的在线环境<sup class="cite">[[3]](#ref12-3)</sup>。
 
-??? microvideo "思维工具微课｜同一个模型，为什么要写两套代码？　4 分 33 秒"
+??? microvideo "思维工具微课｜同一个模型，为什么要写两套代码？　2 分 09 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/f6.jpg">
       <source src="../../assets/video/f6.mp4" type="video/mp4">

@@ -4,7 +4,7 @@
 - id: F1
   title: 报错里的两组数字，在告诉你什么？
   tool: 把错误当线索
-  duration: '4:54'
+  duration: '2:23'
   summary: 报错里的两组数字，正好说明形状哪里对不上，把错误当成线索。
   chapter: 3
   section: '3.2'
@@ -14,7 +14,7 @@
 - id: F2
   title: 模型训练到什么时候，才算“好了”？
   tool: 验收标准先行
-  duration: '4:39'
+  duration: '2:19'
   summary: 训练准确率 97% 交出去，却在实际中认不准：先定好验收标准。
   chapter: 5
   section: '5.2'
@@ -24,7 +24,7 @@
 - id: F3
   title: 最好的那一次结果，怎么就找不回来了？
   tool: 改一处，记一笔
-  duration: '4:07'
+  duration: '2:34'
   summary: 最好的那次结果找不回来了，每次调参都记下改了什么。
   chapter: 6
   section: '6.5'
@@ -34,7 +34,7 @@
 - id: F4
   title: 借来的模型，换台电脑还灵吗？
   tool: 改一处，记一笔
-  duration: '4:47'
+  duration: '2:16'
   summary: 代码和数据一样，换台电脑准确率却掉了：把环境版本写进说明。
   chapter: 7
   section: '7.6'
@@ -44,7 +44,7 @@
 - id: F5
   title: 快一点，还是准一点？
   tool: 权衡表
-  duration: '4:40'
+  duration: '2:09'
   summary: 在社区垃圾分类场景里，用权衡表在“快一点”和“准一点”之间做选择。
   chapter: 11
   section: '11.5'
@@ -54,7 +54,7 @@
 - id: F6
   title: 同一个模型，为什么要写两套代码？
   tool: 权衡表
-  duration: '4:33'
+  duration: '2:09'
   summary: 同一个模型写国际、国产两套代码，用权衡表看懂框架选择。
   chapter: 12
   section: '12.1'

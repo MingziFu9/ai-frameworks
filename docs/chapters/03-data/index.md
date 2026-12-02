@@ -189,7 +189,7 @@ description: 弄清图片、文字、声音在框架里怎样变成数字，认�
 
 两种排法装的是同样多的数字，只是顺序不同，就像一摞作业本可以横着放也可以竖着放。**用哪个框架，就照哪个框架的规矩来**；把一种排法的数据直接交给另一个框架的模型，就会报“形状不对”的错。
 
-??? microvideo "思维工具微课｜报错里的两组数字，在告诉你什么？　4 分 54 秒"
+??? microvideo "思维工具微课｜报错里的两组数字，在告诉你什么？　2 分 23 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/f1.jpg">
       <source src="../../assets/video/f1.mp4" type="video/mp4">
